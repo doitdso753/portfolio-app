@@ -324,6 +324,13 @@
   gap: 16px;
 }
 
+.detail-page__issue dl > div:has(> .issue-diagram) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: none;
+  gap: 6px;
+}
+
 .detail-page__issue dl > div + div {
   margin-top: 16px;
 }
@@ -340,6 +347,24 @@
   flex: 1;
   min-width: 0;
   margin: 0;
+}
+
+.issue-diagram {
+  width: 100%;
+  padding: 12px 0;
+  background: #fafafa;
+  border-radius: var(--size-border-radius);
+  text-align: center;
+  font-size: var(--font-micro);
+}
+
+.issue-diagram > svg {
+  display: block;
+  margin-inline: auto;
+  width: 100%;
+  /* Mermaid가 SVG에 인라인으로 지정하는 최대 너비를 해제합니다. */
+  max-width: none !important;
+  height: auto;
 }
 
 /* ==========================================================================
