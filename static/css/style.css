@@ -721,7 +721,7 @@ p {
    11. 상세 카드 및 이미지 갤러리
    ========================================================================== */
 .detail-panel h3 {
-  max-width: 760px;
+  max-width: var(--section-readable-width);
   margin-left: auto;
   margin-right: auto;
   color: var(--color-dark-grey);
